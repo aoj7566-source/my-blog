@@ -18,28 +18,28 @@ hexo.extend.injector.register("body_end", `
         fixed: true,
         autoplay: false,
         volume: 0.4,
-        audio: [
+    audio: [
           {
             name: "Sugar_story",
             artist: "Nor",
             url: "/music/song1.mp3"
             // cover: "/images/cover1.jpg"
+          },
+          {
+            name: "Starry_Confession",
+            artist: "Synthion",
+            url: "/music/song2.mp3"
+          },
+          {
+            name: "夢路の花(Instrumental Ver.)",
+            artist: "広橋涼",
+            url: "/music/song3.mp3"
+          },
+          {
+            name: "憧れの残響",
+            artist: "DAZBEE",
+            url: "/music/song4.mp3"
           }
-  {
-    name: "Starry_Confession",
-    artist: "Synthion",
-    url: "/music/song2.mp3"
-  },
-  {
-    name: "夢路の花(Instrumental Ver.)",
-    artist: "広橋涼",
-    url: "/music/song3.mp3"
-  },
-  {
-    name: "憧れの残響",
-    artist: "DAZBEE",
-    url: "/music/song4.mp3"
-  }
         ]
       });
 
