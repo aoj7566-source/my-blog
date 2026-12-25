@@ -1,6 +1,6 @@
 hexo.extend.injector.register("body_end", `
   <iframe
-    src="https://live2d.misakamikoto.tech/?pkg=Kana2581/kisaki-uniform-live2d"
+    src="https://kisaki.aoj7566.workers.dev/minimal"
     style="
       position: fixed;
       bottom: 80px;
@@ -12,6 +12,6 @@ hexo.extend.injector.register("body_end", `
       z-index: 999;
       pointer-events: none;
     "
-    allowtransparency="true"
-  ></iframe>
+    allowtransparency="true">
+  </iframe>
 `);
