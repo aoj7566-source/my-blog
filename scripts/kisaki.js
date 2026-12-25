@@ -1,18 +1,9 @@
-hexo.extend.injector.register("body_end", `
-<iframe
-  src="https://kisaki.aoj7566.workers.dev/minimal"
-  style="
-    position: fixed;
-    bottom: 80px;
-    right: 20px;
-    width: 280px;
-    height: 380px;
-    border: none;
-    background: transparent;
-    z-index: 10;
-    will-change: transform;
-    transform: translateZ(0);
-  "
-  allowtransparency="true">
-</iframe>
+﻿hexo.extend.injector.register("body_end", `
+<div style="position:fixed;bottom:80px;right:20px;width:280px;height:380px;z-index:10;will-change:transform;transform:translateZ(0);pointer-events:none;">
+  <iframe
+    src="https://kisaki.aoj7566.workers.dev/minimal"
+    style="width:100%;height:100%;border:none;background:transparent;pointer-events:auto;"
+    allowtransparency="true">
+  </iframe>
+</div>
 `);
