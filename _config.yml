@@ -1,11 +1,11 @@
-title: Hexo
+title: 电器马戏团-再开
 subtitle: ''
 description: ''
 keywords: null
-author: John Doe
-language: en
-timezone: ''
-url: http://example.com
+author: aoj7566
+language: zh-CN
+timezone: 'Asia/Shanghai'
+url: https://my-blog.aoj7566.workers.dev
 permalink: ':year/:month/:day/:title/'
 permalink_defaults: null
 pretty_urls:
