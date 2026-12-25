@@ -9,7 +9,9 @@ hexo.extend.injector.register("body_end", `
     height: 380px;
     border: none;
     background: transparent;
-    z-index: 999;
+    z-index: 10;
+    will-change: transform;
+    transform: translateZ(0);
   "
   allowtransparency="true">
 </iframe>
