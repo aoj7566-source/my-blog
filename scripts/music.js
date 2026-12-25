@@ -14,15 +14,20 @@ hexo.extend.injector.register("body_end", `
       container: document.getElementById('aplayer'),
       fixed: true,
       autoplay: false,
-      volume: 0.6,
+      volume: 0.4,
       audio: [
         {
           name: "Sugar_story",
           artist: "Nor",
-          url: "/music/Sugar_story.mp3",
+          url: "/music/song1.mp3",
           cover: "/images/cover1.jpg"
         }
       ]
     });
   </script>
 `);
+// 监听首次点击，触发播放
+document.addEventListener('click', function firstPlay() {
+  ap.play();
+  document.removeEventListener('click', firstPlay);
+}, { once: true });
