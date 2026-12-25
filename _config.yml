@@ -58,6 +58,39 @@ pagination_dir: page
 include: null
 exclude: null
 ignore: null
-theme: butterfly
+theme: lawson
 deploy:
   type: ''
+
+lawson:
+  brand: 电器马戏团-再开
+  skin: ba
+  avatar: img/personal_img/blue.webp
+  profile:
+    name: aoj7566
+  background:
+    ba:
+      pc: img/bg_img/theme_ba/pc
+      mobile: img/bg_img/theme_ba/mobile
+  topbar:
+    blend_offset: 24
+    show_nav_on_mobile: true
+  motion:
+    ease: "cubic-bezier(0.32, 0.72, 0, 1)"
+    duration: 420
+  search:
+    enabled: true
+    hotkey: "k"
+    placeholder: 搜索文章、标签或关键词…
+    limit: 12
+    empty_text: 没有找到匹配的内容
+  highlight_theme: auto
+  theme:
+    default: ba
+    skins:
+      - id: ba
+        name: BA
+        tagline: aoj的个人博客
+      - id: mc
+        name: MC
+        tagline: aoj的个人博客
