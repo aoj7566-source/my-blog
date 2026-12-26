@@ -125,7 +125,7 @@
         var stored = s.bgUrl && pool.indexOf(s.bgUrl) > -1 ? s.bgUrl : '';
         var url = '';
         if (!s.bgRandom && stored) {
-          url = stored; // 关掉随机 → 固定使用这张
+          url = stored;
         } else if (pool.length) {
           url = pool[Math.floor(Math.random() * pool.length)];
           try { localStorage.setItem(data.settingsKey, JSON.stringify(Object.assign(s, { bgUrl: url }))); } catch (e) {}
@@ -134,11 +134,26 @@
         }
         if (url) {
           root.dataset.hasBg = '1';
-          root.style.setProperty('--bg-image', 'url("' + url + '")');
+          window.__BG_URL__ = url;
         }
       } catch (error) {
         root.dataset.skin = 'ba';
         root.dataset.mode = 'light';
+      }
+    })();
+  </script>
+  <script>
+    (function () {
+      function setBg() {
+        var img = document.querySelector('.bg__img');
+        if (img && window.__BG_URL__ && !img.src) {
+          img.src = window.__BG_URL__;
+        }
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', setBg);
+      } else {
+        setBg();
       }
     })();
   </script>

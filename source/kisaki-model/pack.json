@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "kisaki",
+  "creator": {
+    "name": "Kana2581",
+    "url": "https://github.com/Kana2581"
+  },
+  "order": 100,
+  "accent": "#3B82F6",
+  "assetBase": "/model/kisaki",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 6
+    }
+  },
+  "license": "Non-Commercial Fanwork",
+  "i18n": {
+    "zh-CN": {
+      "name": "Kisaki · 制服",
+      "studioTitle": "Kisaki · 制服 Studio",
+      "tagline": "夏季校服与蓝蝶发饰 · 33 件精修模型",
+      "featureHint": "长发辫三段摆锤、蓝蝶发饰物理、悬浮光环与 AIUEO 口型",
+      "keywords": "kisaki 妃咲 制服 校服 JK 蓝蝶 丸子头 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Kisaki · 制服",
+      "studioTitle": "Kisaki · 制服 Studio",
+      "tagline": "夏季校服與藍蝶髮飾 · 33 件精修模型",
+      "featureHint": "長髮辮三段擺錘、藍蝶髮飾物理、懸浮光環與 AIUEO 口型",
+      "keywords": "kisaki 妃咲 制服 校服 JK 藍蝶 丸子頭 換角色 switch character"
+    },
+    "en": {
+      "name": "Kisaki (Uniform)",
+      "studioTitle": "Kisaki (Uniform) Studio",
+      "tagline": "Summer Uniform & Blue Butterfly · 33 Parts",
+      "featureHint": "Twin-tail pendulum physics, butterfly hairpin, floating halo & AIUEO lip-sync",
+      "keywords": "kisaki uniform jk twin buns butterfly halo switch character"
+    },
+    "ja": {
+      "name": "キサキ（制服）",
+      "studioTitle": "キサキ（制服） Studio",
+      "tagline": "夏服と青い蝶の髪飾り · 33パーツ",
+      "featureHint": "三段揺れお下げ・蝶の髪飾り物理・ヘイロー連動・AIUEOリップシンク",
+      "keywords": "kisaki キサキ 制服 蝶 ヘイロー キャラ切替"
+    },
+    "ko": {
+      "name": "키사키 (교복)",
+      "studioTitle": "키사키 (교복) Studio",
+      "tagline": "하복 & 푸른 나비 머리핀 · 33파츠",
+      "featureHint": "긴 머리 물리, 나비 머리핀, 헤일로 연동 및 AIUEO 립싱크",
+      "keywords": "kisaki 키사키 교복 나비 헤일로 캐릭터 전환"
+    }
+  }
+}

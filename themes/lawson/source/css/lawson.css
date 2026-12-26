@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    lawson —— Hexo 主题样式
    设计语言：Apple 的留白、材质与动效；皮肤 ba（蔚蓝档案）/ mc（Minecraft）
    两套皮肤共用同一套组件，靠 html[data-skin] 切换设计语言，
@@ -1034,4 +1034,20 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 20px)
   .bg, .topbar, .footer, .panel, .search, .to-top, .sheet-menu { display: none !important; }
   body { background: #fff; color: #000; }
   .sheet { box-shadow: none; margin: 0; }
+}
+
+
+/* 背景图铺满修正 */
+.bg__img {
+  position: absolute;
+  inset: -3%;
+  width: 106%;
+  height: 106%;
+  object-fit: cover;
+  object-position: center;
+  filter: blur(var(--bg-blur, 0px));
+  transform: scale(1.03) translateZ(0);
+  transition: opacity 900ms var(--ease);
+  pointer-events: none;
+  will-change: transform;
 }
