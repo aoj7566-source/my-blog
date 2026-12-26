@@ -17,16 +17,15 @@ export function createTypewriter(node, options) {
     const texts = phrase.split('\n');
     const flat = texts[0];
 
-    if (!deleting) {
-      charIndex += 1;
-      node.textContent = flat.slice(0, charIndex);
-      if (charIndex >= flat.length) {
-        deleting = true;
-        timer = window.setTimeout(step, pause);
-        return;
-      }
-      timer = window.setTimeout(step, speed);
-    } else {
+   if (!deleting) {
+  charIndex += 1;
+  node.textContent = flat.slice(0, charIndex);
+  if (charIndex >= flat.length) {
+    running = false;
+    return;
+  }
+  timer = window.setTimeout(step, speed);
+} else {
       charIndex -= 1;
       node.textContent = flat.slice(0, Math.max(0, charIndex));
       if (charIndex <= 0) {

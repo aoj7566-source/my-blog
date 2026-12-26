@@ -45,11 +45,14 @@ hexo.extend.injector.register("body_end", `
 
       // 2. 首次用户交互时尝试播放，并标记已触发
       var firstPlayDone = false;
-      function tryPlay() {
-        if (firstPlayDone) return;
-        firstPlayDone = true;
-        ap.play().catch(function () {});
-      }
+     function tryPlay() {
+  if (firstPlayDone) return;
+  firstPlayDone = true;
+  var p = ap.play();
+  if (p && typeof p.catch === 'function') {
+    p.catch(function () {});
+  }
+}
       document.addEventListener('click', tryPlay, { once: true });
       document.addEventListener('touchstart', tryPlay, { once: true });
 

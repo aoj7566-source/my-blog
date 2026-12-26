@@ -19,12 +19,12 @@ const DEFAULTS = {
 hero: {
   title: '电器马戏团-再开',
     subtitle: '我们所度过的每个平凡的日常，也许就是连续发生的奇迹',
-    typewriter: {
-      enabled: true,
-      speed: 95,
-      pause: 1800,
-      phrases: ['我们所度过的每个平凡的日常，也许就是连续发生的奇迹']
-    },
+       typewriter: {
+  enabled: true,
+  speed: 95,
+  pause: 1800,
+  phrases: ['我们所度过的每个平凡的日常，也许就是连续发生的奇迹']
+},
     scroll_hint: '向下滚动'
   },
   avatar: 'img/personal_img/bf4c3759123c6a8a93e6a48a8d4fbbf6.JPG',
