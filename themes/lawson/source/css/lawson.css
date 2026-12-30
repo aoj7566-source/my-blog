@@ -1051,3 +1051,19 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 20px)
   pointer-events: none;
   will-change: transform;
 }
+
+/* Keep scrolling headings from showing through the fixed navigation. */
+html:not([data-page="index"]) .topbar,
+.topbar.is-scrolled {
+  background: var(--surface-solid);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+html[data-skin="mc"]:not([data-page="index"]) .topbar,
+html[data-skin="mc"] .topbar.is-scrolled {
+  background: #3c2e22;
+}
+html[data-skin="mc"][data-mode="dark"]:not([data-page="index"]) .topbar,
+html[data-skin="mc"][data-mode="dark"] .topbar.is-scrolled {
+  background: #191410;
+}
