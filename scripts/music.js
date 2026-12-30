@@ -5,10 +5,9 @@ hexo.extend.injector.register("head_end", () => {
   return css("https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css");
 });
 
-// 注入 APlayer + PJAX + 初始化逻辑到 </body> 前
+// 注入 APlayer 和初始化逻辑到 </body> 前
 hexo.extend.injector.register("body_end", `
   <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js"></script>
   <div id="aplayer"></div>
   <script>
     (function () {
@@ -56,26 +55,6 @@ hexo.extend.injector.register("body_end", `
       document.addEventListener('click', tryPlay, { once: true });
       document.addEventListener('touchstart', tryPlay, { once: true });
 
-      // 3. 初始化 PJAX
-      var pjax = new Pjax({
-        elements: "a[href^='/']:not([href^='//']):not([target='_blank'])",
-        selectors: [".sheet"]
-      });
-
-      // 4. PJAX 切换完成后重新初始化主题脚本
-      document.addEventListener('pjax:complete', function () {
-        if (typeof window.lawsonInit === 'function') {
-          window.lawsonInit();
-        }
-        document.querySelectorAll('.reveal').forEach(function (el) {
-          el.classList.add('reveal--visible');
-        });
-
-        // 如果之前还没触发播放，切页完成后补一次
-        if (!firstPlayDone) {
-          tryPlay();
-        }
-      });
     })();
   </script>
 `);
