@@ -1,0 +1,9 @@
+{
+  "origins": [
+    "https://my-blog.aoj7566.workers.dev",
+    "https://aoj7566.dpdns.org"
+  ],
+  "originsRegex": [
+    "http://localhost:[0-9]+"
+  ]
+}
