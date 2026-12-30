@@ -26,6 +26,9 @@
       <div class="profile__id">
         <p class="eyebrow"><%= L.profile.title %></p>
         <h2 class="profile__name"><%= L.profile.name %></h2>
+        <% if (L.profile.bio) { %>
+          <p class="eyebrow profile__bio"><%= L.profile.bio %></p>
+        <% } %>
         <% if (L.profile.email) { %>
           <a class="profile__email" href="mailto:<%= L.profile.email %>">
             <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
