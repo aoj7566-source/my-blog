@@ -4,6 +4,7 @@ import { createTypewriter } from './typewriter.js';
 import { syncClickFx } from './clickfx.js';
 import { initSearch, openSearch, closeSearch, isSearchOpen } from './search.js';
 import { initMotion } from './motion.js';
+import { initNavigation } from './navigation.js';
 
 const root = document.documentElement;
 const topbar = document.getElementById('topbar');
@@ -14,11 +15,12 @@ const modeIconSelector = '[data-mode-icon] use';
 const MODE_ICONS = { light: '#icon-sun', dark: '#icon-moon', system: '#icon-monitor' };
 const SKIN_IDS = (data.skins || []).map(skin => skin.id);
 
-const typewriter = createTypewriter(typewriterNode, {
+const typewriterOptions = {
   phrases: (data.typewriter && data.typewriter.phrases) || [],
   speed: (data.typewriter && data.typewriter.speed) || 95,
   pause: (data.typewriter && data.typewriter.pause) || 1800
-});
+};
+let typewriter = createTypewriter(typewriterNode, typewriterOptions);
 
 /* ----------------------------- 状态 → DOM ----------------------------- */
 
@@ -290,5 +292,17 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () 
 
 initSearch();
 initMotion();
+initNavigation();
+document.addEventListener('lawson:navigate', () => {
+  closeMenu();
+  closePanel();
+  closeSearch();
+  closePopovers();
+  syncSkinControls(state);
+  syncControls(state);
+  typewriter.stop();
+  typewriter = createTypewriter(document.querySelector('[data-typewriter]'), typewriterOptions);
+  if (state.typewriter !== false) typewriter.start();
+});
 subscribe(applyState);
 syncClickFx();

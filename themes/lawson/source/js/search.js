@@ -161,7 +161,7 @@ export function initSearch() {
         setActive(active - 1);
       } else if (event.key === 'Enter') {
         const node = resultsBox && resultsBox.querySelector(`.search-result[data-index="${active}"]`);
-        if (node) window.location.href = node.getAttribute('href');
+        if (node) node.click();
       }
     });
   }
