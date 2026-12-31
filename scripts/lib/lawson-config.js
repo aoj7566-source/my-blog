@@ -38,7 +38,7 @@ hero: {
   nav: [
     { label: '首页', url: '' },
     { label: '文章', url: 'archives/' },
-    { label: '关于', url: 'about/' }
+    { label: '关于', url: 'https://bangumi.tv/user/256304' }
   ],
   theme: {
     default: 'ba',
